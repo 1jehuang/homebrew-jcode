@@ -1,13 +1,13 @@
 class Jcode < Formula
   desc "AI coding agent powered by Claude and ChatGPT"
   homepage "https://github.com/1jehuang/jcode"
-  version "1.11.6"
+  version "1.11.7"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/1jehuang/jcode/releases/download/v1.11.6/jcode-macos-aarch64.tar.gz"
-      sha256 "2944ce82ca0b825939d379d0c8c97bc1fa7686f165a5b4c8dbd751662a245cfe"
+      url "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-macos-aarch64.tar.gz"
+      sha256 "1e22ff92826da8984265ff16d21d7a068be12f999f6e30d1ff968f2c2ec5d6b8"
 
       def install
         bin.install "jcode-macos-aarch64" => "jcode"
@@ -15,8 +15,8 @@ class Jcode < Formula
     end
 
     on_intel do
-      url "https://github.com/1jehuang/jcode/releases/download/v1.11.6/jcode-macos-x86_64.tar.gz"
-      sha256 "99220fedd008cdd55ce3b557e025b99b79266c64e73a9475c517104ef9efc715"
+      url "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-macos-x86_64.tar.gz"
+      sha256 "8de9809338f791dedfc73f5ee86f9a558bba59bfe8dc2f722917e63cc190a790"
 
       def install
         bin.install "jcode-macos-x86_64" => "jcode"
@@ -26,8 +26,8 @@ class Jcode < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/1jehuang/jcode/releases/download/v1.11.6/jcode-linux-x86_64.tar.gz"
-      sha256 "0ea61d6f6fbbf8bae893b0a4bbba723f1d40873ac95a8a8752492ffb3d1af150"
+      url "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-linux-x86_64.tar.gz"
+      sha256 "b8188deb7f65b1297570bfff213e8e891538895ecf7719018e89810132c7372f"
 
       def install
         libexec.install "jcode-linux-x86_64", "jcode-linux-x86_64.bin"
@@ -40,8 +40,8 @@ exec "#{libexec}/jcode-linux-x86_64" "$@"
     end
 
     on_arm do
-      url "https://github.com/1jehuang/jcode/releases/download/v1.11.6/jcode-linux-aarch64.tar.gz"
-      sha256 "a926af052eca4c43a92466271a4475b3adfef5e90aae2ef50ee751b237707404"
+      url "https://github.com/1jehuang/jcode/releases/download/v1.11.7/jcode-linux-aarch64.tar.gz"
+      sha256 "9345b28ede59b6154555aef2675e0eeb6ec3a06499d490b71db3fe79c5c7b03e"
 
       def install
         bin.install "jcode-linux-aarch64" => "jcode"
